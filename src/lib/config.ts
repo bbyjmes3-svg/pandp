@@ -16,7 +16,7 @@ export const siteConfig: SiteConfig = {
   brandTagline: "Saint Lucia Escapes",
   contactEmail: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "hello@pitonandpalm.com",
   affiliate: {
-    travelpayoutsMarker: process.env.NEXT_PUBLIC_TP_MARKER || "",
+    travelpayoutsMarker: process.env.NEXT_PUBLIC_TP_MARKER || "626320",
     bookingAid: process.env.NEXT_PUBLIC_BOOKING_AID || "",
     viatorPid: process.env.NEXT_PUBLIC_VIATOR_PID || "",
     sandalsBaseUrl:
