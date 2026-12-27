@@ -1,0 +1,24 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+}
+
+:root {
+  --bg-sand: #f7f5ee;
+  --bg-cream: #fffdf8;
+  --emerald-deep: #133b30;
+  --emerald-mid: #1f5b48;
+  --sage-soft: #e5efe9;
+  --gold-warm: #c78a3b;
+  --ink: #13251f;
+  --muted: #4d645b;
+}
+
+body {
+  background-color: var(--bg-sand);
+  color: var(--ink);
+  font-family: var(--font-sans);
+}
